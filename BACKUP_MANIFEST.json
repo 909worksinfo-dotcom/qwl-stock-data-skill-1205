@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "artifact": "qwl-stock-data-skill-1205",
+  "sha256": {
+    "skill/SKILL.md": "1ec0f49f8af0773a9c2be1a56d2e58dafd8e4a459ce170ac180e9c6c563c1ad8",
+    "skill/agents/openai.yaml": "1f7ac0b791d586c19a79a8da3dd84984ab01c18829c27a9212606431aa5bff53",
+    "skill/references/01-data-sources.md": "4ca0caaf3f5f00cfcf249488b05641429431dd8e17d4e90bc62674032d743e24",
+    "skill/references/02-pit-quality.md": "adaf1d2e1916121769367cf60a996f85ed75552235aecea336bbcaec08c41afa",
+    "skill/references/03-operations.md": "03fb85b85771db1c3f7daf01c30d6b45a122ecc24d290e0b6789a2d7ed29e2b5",
+    "skill/references/04-known-gaps.md": "c94178874019e4a5163d4186d39839afafee27789087ad12ccd682febb29929a",
+    "skill/references/05-universe-storage.md": "b670c1c9d617c100e93acf68cce83ca37cd6291affb90d375521f779a904c9f9",
+    "skill/references/06-weekly-publication.md": "f1b530fdedddc92330c88e326e0a9db4bff4a1ce17b35e42536fc048c9fc8f08"
+  }
+}
